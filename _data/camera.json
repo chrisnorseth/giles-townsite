@@ -383,5 +383,12 @@
     "month_label": "November 2026",
     "image": "/assets/camera/20261128T124926.jpg",
     "thumbnail": "/assets/camera/20261128T124926-thumb.jpg"
+  },
+  {
+    "captured_at": "2026-11-29T12:49:00-07:00",
+    "label": "November 29, 2026 at 12:49 PM Mountain Time",
+    "month_label": "November 2026",
+    "image": "/assets/camera/20261129T124926.jpg",
+    "thumbnail": "/assets/camera/20261129T124926-thumb.jpg"
   }
 ]
