@@ -516,5 +516,12 @@
     "month_label": "December 2026",
     "image": "/assets/camera/20261217T124926.jpg",
     "thumbnail": "/assets/camera/20261217T124926-thumb.jpg"
+  },
+  {
+    "captured_at": "2026-12-18T12:49:00-07:00",
+    "label": "December 18, 2026 at 12:49 PM Mountain Time",
+    "month_label": "December 2026",
+    "image": "/assets/camera/20261218T124926.jpg",
+    "thumbnail": "/assets/camera/20261218T124926-thumb.jpg"
   }
 ]
