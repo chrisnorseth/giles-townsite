@@ -572,5 +572,19 @@
     "month_label": "December 2026",
     "image": "/assets/camera/20261225T124925.jpg",
     "thumbnail": "/assets/camera/20261225T124925-thumb.jpg"
+  },
+  {
+    "captured_at": "2026-12-26T12:49:00-07:00",
+    "label": "December 26, 2026 at 12:49 PM Mountain Time",
+    "month_label": "December 2026",
+    "image": "/assets/camera/20261226T124926.jpg",
+    "thumbnail": "/assets/camera/20261226T124926-thumb.jpg"
+  },
+  {
+    "captured_at": "2026-12-27T12:49:00-07:00",
+    "label": "December 27, 2026 at 12:49 PM Mountain Time",
+    "month_label": "December 2026",
+    "image": "/assets/camera/20261227T124927.jpg",
+    "thumbnail": "/assets/camera/20261227T124927-thumb.jpg"
   }
 ]
