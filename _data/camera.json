@@ -614,5 +614,12 @@
     "month_label": "December 2026",
     "image": "/assets/camera/20261231T124925.jpg",
     "thumbnail": "/assets/camera/20261231T124925-thumb.jpg"
+  },
+  {
+    "captured_at": "2027-01-01T12:49:00-07:00",
+    "label": "January 1, 2027 at 12:49 PM Mountain Time",
+    "month_label": "January 2027",
+    "image": "/assets/camera/20270101T124927.jpg",
+    "thumbnail": "/assets/camera/20270101T124927-thumb.jpg"
   }
 ]
